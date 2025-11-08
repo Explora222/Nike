@@ -1,0 +1,159 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike | Just Do It</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Futura:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <svg width="60" height="30" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M58.5 2.5C53.5 12.5 43.5 27.5 28.5 27.5C13.5 27.5 3.5 12.5 0.5 2.5" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+                </svg>
+                <span>NIKE</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="#" class="nav-link">Men</a></li>
+                    <li><a href="#" class="nav-link">Women</a></li>
+                    <li><a href="#" class="nav-link">Kids</a></li>
+                    <li><a href="#" class="nav-link">Sale</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 21L16.65 16.65M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+                <button class="icon-btn cart-btn" aria-label="Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 22C9.55228 22 10 21.5523 10 21C10 20.4477 9.55228 20 9 20C8.44772 20 8 20.4477 8 21C8 21.5523 8.44772 22 9 22Z" stroke="currentColor" stroke-width="2"/><path d="M20 22C20.5523 22 21 21.5523 21 21C21 20.4477 20.5523 20 20 20C19.4477 20 19 20.4477 19 21C19 21.5523 19.4477 22 20 22Z" stroke="currentColor" stroke-width="2"/><path d="M1 1H5L7.68 14.39C7.77144 14.85 8.02191 15.264 8.38755 15.5583C8.75318 15.8526 9.2107 16.009 9.68 16H19.4C19.8693 16.009 20.3268 15.8526 20.6925 15.5583C21.0581 15.264 21.3086 14.85 21.4 14.39L23 6H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="hamburger" aria-label="Menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <ul class="mobile-nav-list">
+            <li><a href="#" class="mobile-nav-link active">Home</a></li>
+            <li><a href="#" class="mobile-nav-link">Men</a></li>
+            <li><a href="#" class="mobile-nav-link">Women</a></li>
+            <li><a href="#" class="mobile-nav-link">Kids</a></li>
+            <li><a href="#" class="mobile-nav-link">Sale</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Just Do It</h1>
+            <p class="hero-subtitle">Unleash Your Inner Champion</p>
+            <a href="#products" class="btn-primary">Shop Now</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1920&auto=format&fit=crop" alt="Nike Air Max sneakers in action" class="hero-image" loading="lazy">
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Featured Sneakers</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <article class="product-card" data-name="Air Max 270" data-price="150">
+                    <div class="product-image-wrapper">
+                        <img src="Nike Air Max 270.webp" alt="Nike Air Max 270 Red" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Air Max 270</h3>
+                        <p class="product-price">R2700</p>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card" data-name="React Element 55" data-price="130">
+                    <div class="product-image-wrapper">
+                        <img src="Nike React Element 55 White.png" alt="Nike React Element 55 White" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">React Element 55</h3>
+                        <p class="product-price">R2210</p>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card" data-name="Air Jordan 1" data-price="170">
+                    <div class="product-image-wrapper">
+                        <img src="Air Jordan 1 Chicago.jpg" alt="Air Jordan 1 Chicago" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Air Jordan 1</h3>
+                        <p class="product-price">R2890</p>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card" data-name="Blazer Mid '77" data-price="110">
+                    <div class="product-image-wrapper">
+                        <img src="Nike Blazer Mid 77 Vintage.jpeg" alt="Nike Blazer Mid 77 Vintage" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Blazer Mid '77</h3>
+                        <p class="product-price">R1870</p>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 5 -->
+                <article class="product-card" data-name="Zoom Freak 4" data-price="140">
+                    <div class="product-image-wrapper">
+                        <img src="Nike Zoom Freak 4.png" alt="Nike Zoom Freak 4" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Zoom Freak 4</h3>
+                        <p class="product-price">R2380</p>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </article>
+
+                <!-- Product 6 -->
+                <article class="product-card" data-name="Air Force 1" data-price="110">
+                    <div class="product-image-wrapper">
+                        <img src="Nike Air Force 1 White.webp" alt="Nike Air Force 1 White" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Air Force 1</h3>
+                        <p class="product-price">R1870</p>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Designed by Shumani Monyai</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
